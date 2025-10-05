@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Teacher's Day — Miss Hafsa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1: linear-gradient(135deg,#f6d365 0%, #fda085 50%, #ff9a9e 100%);
+      --card-bg: rgba(255,255,255,0.88);
+      --accent: #6c63ff;
+      --glass: rgba(255,255,255,0.22);
+      --glass-2: rgba(255,255,255,0.12);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Poppins,system-ui,Segoe UI,Roboto,Arial;color:#222}
+    body{
+      background: radial-gradient(circle at 10% 10%, rgba(255,255,255,0.06), transparent 8%),
+                  var(--bg1);
+      display:flex;align-items:center;justify-content:center;padding:32px;
+    }
+
+    .stage{width:100%;max-width:980px;border-radius:20px;padding:28px;backdrop-filter: blur(6px);background:linear-gradient(180deg, rgba(255,255,255,0.15), rgba(255,255,255,0.06));box-shadow:0 10px 40px rgba(0,0,0,0.15);position:relative;overflow:hidden}
+
+    header{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+    .logo{width:72px;height:72px;border-radius:14px;background:linear-gradient(135deg,#fff,#fff0);display:flex;align-items:center;justify-content:center;font-family:'Great Vibes',cursive;font-size:28px;color:var(--accent);box-shadow:0 6px 18px rgba(108,99,255,0.18)}
+
+    .title{flex:1}
+    .title h1{margin:0;font-size:22px;letter-spacing:0.2px}
+    .subtitle{margin:2px 0 0;font-size:13px;color:#2b2b2bcc}
+
+    .card{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:stretch}
+    @media (max-width:880px){.card{grid-template-columns:1fr;}}
+
+    .left{padding:22px;border-radius:14px;background:var(--card-bg);box-shadow:0 6px 24px rgba(12,10,20,0.06)}
+    .hero-name{display:flex;align-items:center;gap:14px}
+    .avatar{width:84px;height:84px;border-radius:12px;flex-shrink:0;background:linear-gradient(135deg,#fff,#f8f8ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:18px}
+    .greeting{font-size:20px;margin:0;font-weight:700}
+    .greeting small{display:block;font-size:13px;color:#333}
+
+    .wishes{margin-top:16px;min-height:160px}
+    .wish-box{padding:14px;border-radius:10px;background:linear-gradient(90deg, rgba(108,99,255,0.06), rgba(108,99,255,0.03));border:1px solid rgba(108,99,255,0.06);font-size:15px;line-height:1.5}
+
+    .controls{display:flex;gap:8px;margin-top:14px}
+    .btn{padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:white;font-weight:600;cursor:pointer;box-shadow:0 6px 18px rgba(108,99,255,0.16);transition:transform .18s ease}
+    .btn:active{transform:translateY(2px)}
+    .btn.ghost{background:transparent;color:var(--accent);box-shadow:none;border:1px solid rgba(108,99,255,0.12)}
+
+    .right{padding:22px;border-radius:14px;background:linear-gradient(180deg,var(--glass),var(--glass-2));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+    .right h2{font-family:'Great Vibes',cursive;margin:6px 0 0;font-size:36px;color:#2b2b2b}
+    .right p{margin:0;font-size:14px;color:#111}
+
+    .floating-stars{position:absolute;inset:0;pointer-events:none}
+    .star{position:absolute;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.9);filter: blur(0.6px);opacity:0.9;transform:scale(0)}
+
+    /* confetti */
+    .confetti-piece{position:absolute;width:10px;height:14px;opacity:0;transform-origin:center;}
+
+    footer{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+    .footer-left{font-size:13px;color:#222}
+    .share{display:flex;gap:8px}
+    .badge{font-size:12px;padding:6px 8px;border-radius:8px;background:rgba(0,0,0,0.06)}
+
+    /* typing cursor */
+    .typed{display:inline-block;border-right:2px solid rgba(0,0,0,0.18);padding-right:6px}
+
+    /* small responsive */
+    @media (max-width:520px){.right h2{font-size:28px}.avatar{width:64px;height:64px}}
+  </style>
+</head>
+<body>
+  <div class="stage" role="main" aria-label="Teacher's day card for Miss Hafsa">
+    <div class="floating-stars" aria-hidden="true"></div>
+
+    <header>
+      <div class="logo">❤</div>
+      <div class="title">
+        <h1>Happy Teacher's Day — Special Wish for <strong>Miss Hafsa</strong></h1>
+        <div class="subtitle">A beautifully animated greeting — crafted with love ❤️</div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button class="btn" id="playAll">Play Wishes</button>
+        <button class="btn ghost" id="downloadBtn">Print / Save</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="left">
+        <div class="hero-name">
+          <div class="avatar">MH</div>
+          <div>
+            <p class="greeting">To the one who lights the path — <strong>Miss Hafsa</strong><br><small>Thank you for every lesson, every smile, and every moment you believed in us.</small></p>
+          </div>
+        </div>
+
+        <div class="wishes" id="wishes">
+          <div class="wish-box" id="wishBox" aria-live="polite"></div>
+        </div>
+
+        <div class="controls">
+          <button class="btn" id="prev">← Previous</button>
+          <button class="btn" id="next">Next →</button>
+          <button class="btn ghost" id="random">Surprise me</button>
+        </div>
+
+        <div style="margin-top:12px">
+          <small class="badge">Tip: Click "Play Wishes" to hear the wishes spoken aloud.</small>
+        </div>
+      </div>
+
+      <aside class="right">
+        <h2>Miss Hafsa</h2>
+        <p>Our guide, mentor &amp; friend — you make learning feel like magic ✨</p>
+        <div id="heartBox" aria-hidden="true"></div>
+      </aside>
+    </section>
+
+    <footer>
+      <div class="footer-left">Made by Iqra Aslam ❤️ for <strong>Miss Hafsa</strong></div>
+      <div class="share">
+        <button class="btn ghost" id="copyBtn">Copy Message</button>
+        <button class="btn ghost" id="printBtn">Print</button>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Wishes array (lots of piyari-piyari wishes in English and a touch of Urdu)
+    const wishes = [
+      "Happy Teacher's Day, Miss Hafsa! Your kindness turns every lesson into a memory.",
+      "Aap ki mehnat aur pyaar ne humay behtar insaan banaya — Shukriya, Miss Hafsa!",
+      "Thank you for believing in us even when we doubted ourselves.",
+      "Your words are the compass that guides our future. Happy Teacher's Day!",
+      "Miss Hafsa, your patience is endless and your lessons priceless. We are grateful.",
+      "Aap ki muskurahat hamaray liye bohat qeemti hai — Happy Teacher's Day!",
+      "To the teacher who sprinkles knowledge with love — we celebrate you today.",
+      "Because of you, we dream bigger. Thank you for everything, Miss Hafsa.",
+      "Har din aap se seekh kar khushi hoti hai. Khuda aap ko khush rakhe.",
+      "Wishing you a day as wonderful as your guidance — Happy Teacher's Day!",
+      "You taught us to think, care, and shine. This day is for you, Miss Hafsa.",
+      "Aap hamari inspiration hain — dil se mubarakbaad!",
+      "Your lessons stay with us forever. Thank you for being our light.",
+      "To many more years of learning under your care — Happy Teacher's Day!",
+      "Miss Hafsa, we appreciate every small effort you make to shape our future."
+    ];
+
+    // DOM refs
+    const wishBox = document.getElementById('wishBox');
+    const nextBtn = document.getElementById('next');
+    const prevBtn = document.getElementById('prev');
+    const randomBtn = document.getElementById('random');
+    const playAll = document.getElementById('playAll');
+    const copyBtn = document.getElementById('copyBtn');
+    const printBtn = document.getElementById('printBtn');
+    const downloadBtn = document.getElementById('downloadBtn');
+
+    let idx = 0;
+    let typingTimeout;
+
+    function typeText(text, el){
+      clearTimeout(typingTimeout);
+      el.innerHTML = '';
+      let i=0;
+      const span = document.createElement('span');
+      span.className = 'typed';
+      el.appendChild(span);
+      function step(){
+        if(i<=text.length){
+          span.textContent = text.slice(0,i);
+          i++;
+          typingTimeout = setTimeout(step, 28 + Math.random()*30);
+        } else {
+          span.classList.remove('typed');
+        }
+      }
+      step();
+    }
+
+    function showWish(index){
+      idx = (index+wishes.length)%wishes.length;
+      typeText(wishes[idx], wishBox);
+      speak(wishes[idx]);
+    }
+
+    nextBtn.addEventListener('click', ()=> showWish(idx+1));
+    prevBtn.addEventListener('click', ()=> showWish(idx-1));
+    randomBtn.addEventListener('click', ()=> showWish(Math.floor(Math.random()*wishes.length)));
+
+    // Speech
+    function speak(text){
+      if(!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.rate = 0.95; u.pitch = 1.05; u.lang = 'en-US';
+      window.speechSynthesis.speak(u);
+    }
+
+    playAll.addEventListener('click', ()=>{
+      // play current then cycle through with delay
+      if(!('speechSynthesis' in window)){
+        alert('Speech not supported in this browser.');
+        return;
+      }
+      // speak all wishes sequentially
+      let delay = 0;
+      window.speechSynthesis.cancel();
+      wishes.forEach((w, i)=>{
+        const u = new SpeechSynthesisUtterance(w);
+        u.rate = 0.95; u.pitch = 1.05; u.lang = 'en-US';
+        u.delay = delay;
+        setTimeout(()=>{ typeText(w, wishBox); window.speechSynthesis.speak(u); }, delay);
+        delay += Math.max(2200, w.length*55);
+      });
+    });
+
+    // Copy message
+    copyBtn.addEventListener('click', async ()=>{
+      try{
+        await navigator.clipboard.writeText(wishes[idx]);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(()=> copyBtn.textContent = 'Copy Message',1200);
+      }catch(e){
+        alert('Copy failed. You can select the message and copy manually.');
+      }
+    });
+
+    // Print / Save
+    printBtn.addEventListener('click', ()=> window.print());
+    downloadBtn.addEventListener('click', ()=> window.print());
+
+    // keyboard navigation
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'ArrowRight') showWish(idx+1);
+      if(e.key === 'ArrowLeft') showWish(idx-1);
+      if(e.key === ' ') { e.preventDefault(); playAll.click(); }
+    });
+
+    // initial show
+    showWish(0);
+
+    // floating stars animation
+    const starsContainer = document.querySelector('.floating-stars');
+    for(let i=0;i<20;i++){
+      const s = document.createElement('div');
+      s.className = 'star';
+      s.style.left = Math.random()*100 + '%';
+      s.style.top = Math.random()*100 + '%';
+      s.style.width = (6+Math.random()*12)+'px';
+      s.style.height = s.style.width;
+      s.style.opacity = 0.8*Math.random()+0.2;
+      starsContainer.appendChild(s);
+      // animate
+      (function(el){
+        const dur = 3000 + Math.random()*5000;
+        el.animate([
+          {transform: 'scale(0)', opacity:0},
+          {transform: 'scale(1.1)', opacity:el.style.opacity},
+          {transform: 'scale(0.4)', opacity:0}
+        ],{duration:dur,iterations:Infinity,easing:'ease-in-out',delay: Math.random()*2000});
+      })(s);
+    }
+
+    // confetti generator (small burst on load)
+    function popConfetti(x,y,count=30){
+      for(let i=0;i<count;i++){
+        const c = document.createElement('div');
+        c.className = 'confetti-piece';
+        c.style.left = x + 'px'; c.style.top = y + 'px';
+        c.style.background = ['#FF595E','#FFCA3A','#8AC926','#1982C4','#6c63ff'][Math.floor(Math.random()*5)];
+        c.style.transform = `rotate(${Math.random()*360}deg)`;
+        document.body.appendChild(c);
+        const vx = (Math.random()-0.5)*700; // velocity
+        const vy = - (200 + Math.random()*900);
+        const rot = (Math.random()-0.5)*900;
+        c.animate([
+          {opacity:1, transform: `translate(0px,0px) rotate(0deg)`},
+          {opacity:1, transform: `translate(${vx}px, ${vy}px) rotate(${rot}deg)`},
+          {opacity:0, transform: `translate(${vx*1.8}px, ${vy*1.6}px) rotate(${rot*1.2}deg)`}
+        ],{duration:1200+Math.random()*900,easing:'cubic-bezier(.2,.8,.2,1)'});
+        setTimeout(()=> c.remove(),2200);
+      }
+    }
+
+    // small heart animation in right panel
+    const heartBox = document.getElementById('heartBox');
+    function spawnHeart(){
+      const h = document.createElement('div');
+      h.innerHTML = '💖';
+      h.style.fontSize = (14+Math.random()*20)+'px';
+      h.style.opacity = 0.95; h.style.transform = 'translateY(0px) scale(1)';
+      heartBox.appendChild(h);
+      h.animate([
+        {transform: 'translateY(0) scale(0.8)', opacity:1},
+        {transform: `translateY(-48px) scale(1.3)`, opacity:0}
+      ],{duration:1200,iterations:1,easing:'ease-out'});
+      setTimeout(()=> h.remove(),1100);
+    }
+    setInterval(spawnHeart, 900);
+
+    // confetti on load near play button
+    window.addEventListener('load', ()=>{
+      const rect = playAll.getBoundingClientRect();
+      popConfetti(rect.left + rect.width/2, rect.top + rect.height/2, 28);
+    });
+
+    // clicking anywhere on right panel pops confetti
+    document.querySelector('.right').addEventListener('click', (e)=>{
+      popConfetti(e.clientX, e.clientY, 40);
+    });
+
+    // Accessibility: focus styles
+    document.addEventListener('focusin', (e)=>{ if(e.target.classList) e.target.style.outline='3px solid rgba(108,99,255,0.14)'; });
+    document.addEventListener('focusout', (e)=>{ if(e.target.classList) e.target.style.outline=''; });
+
+    // small hint: expose wishes array for quick edits in console
+    console.log('Wishes available at `wishes` array. Edit it to customize messages.');
+  </script>
+</body>
+</html>
